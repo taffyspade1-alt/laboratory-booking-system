@@ -13,10 +13,7 @@
           <el-button type="primary" size="large" style="width:100%" :loading="loading" @click="handleLogin">登录</el-button>
         </el-form-item>
       </el-form>
-      <div class="login-hint">
-        管理员：admin / admin123<br />
-        学生：student1 / student123
-      </div>
+      <div class="login-hint">请使用管理员或学生账号登录，账号信息见项目文档</div>
     </div>
   </div>
 </template>
