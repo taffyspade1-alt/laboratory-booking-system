@@ -17,9 +17,12 @@
 ### 方式 A：Docker Compose 一键启动（推荐）
 
 ```bash
-cd 实验室预约系统
+git clone https://github.com/taffyspade1-alt/laboratory-booking-system.git
+cd laboratory-booking-system
 docker compose up -d --build
 ```
+
+> 若已下载源码压缩包，解压后进入解压目录（其下的 `docker-compose.yml` 所在目录）执行 `docker compose up -d --build` 即可，目录名可任意。
 
 - 前端：http://localhost:8080
 - 后端 API 文档：http://localhost:8000/docs
@@ -110,7 +113,7 @@ npm run dev
 ## 五、项目结构
 
 ```
-实验室预约系统/
+laboratory-booking-system/
 ├── database/init.sql          # 完整数据库脚本（建表/约束/索引/种子数据）
 ├── backend/
 │   ├── app/
